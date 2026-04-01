@@ -1,0 +1,19 @@
+{
+  "name": "slack-set-photo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "dependencies": {
+    "@slack/web-api": "^7.0.0",
+    "@types/sharp": "^0.31.1",
+    "dotenv": "^16.0.0",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}
